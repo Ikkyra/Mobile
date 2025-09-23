@@ -1,16 +1,5 @@
-# flutter_application_1
+Rifki Abiyan
+2309106030
+Profile Page Project
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="615" height="851" alt="Flutter_ProfilePage" src="https://github.com/user-attachments/assets/695bce90-0d39-4d94-b07c-b0ae17c01540" />
